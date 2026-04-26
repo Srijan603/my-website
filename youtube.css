@@ -1,0 +1,58 @@
+.image{
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    vertical-align: top;
+}
+.name{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-left: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0;
+}
+.friends{
+    color: gray;
+    font-size: 14px;
+    margin-top: 3px;
+    margin-left: 4px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 0;
+}
+.add-friend{
+    margin-top: 10px;
+    margin-left: 4px;
+    padding: 8px 17px;
+    background-color: #1982f2;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-bottom: 7px;
+}
+.exercise{
+    display: inline-block;
+    margin: 6px;
+    box-shadow: gray 0px 0px 5px;
+    min-height: 250px;
+    width: 170px;
+    vertical-align: top;
+}
+.pfp{
+    width: 25px;
+    height: 25px;
+    border-radius: 30px;
+    display: inline-block;
+    vertical-align: middle;
+}
+.info{
+    display: inline-block;
+}
+.friends {
+    display: inline-block;
+    vertical-align: middle;
+}
+.bottom {
+    margin-left: 5px;
+}
